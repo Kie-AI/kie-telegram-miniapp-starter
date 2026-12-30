@@ -1,0 +1,32 @@
+{
+  "name": "kie-telegram-miniapp-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript starter kit, Telegram Stars (XTR) credit ledger, HMAC WebApp initData verifier, Claude Code Skill, and n8n workflow for building multimodal AI Telegram Bots & Mini Apps (Video, Image, Music, Chat) on Kie.ai.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kie-AI/kie-telegram-miniapp-starter.git"
+  },
+  "homepage": "https://kie.ai/telegram-miniapp-ai-api",
+  "keywords": [
+    "telegram-mini-app",
+    "telegram-bot",
+    "telegram-stars",
+    "ai-video-api",
+    "ai-image-api",
+    "music-api",
+    "usdt-api",
+    "claude-code-skill",
+    "n8n-workflow",
+    "kie-ai"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "dry-run": "node --experimental-strip-types src/cli/demo.ts --dry-run",
+    "start": "node --experimental-strip-types src/cli/server.ts",
+    "test": "node --experimental-strip-types src/lib/smoke-test.ts"
+  }
+}
